@@ -1,3 +1,3 @@
 ## 1.0.0
 
--   Initial update.
+-   Initial release
