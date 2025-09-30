@@ -18,8 +18,8 @@ repositories {
 
 ```gradle
 dependencies {
-    modCompileOnlyApi "dev.scsupercraft.mc.libraries:corelib-common-${minecraft_version}:${corelib_version}"
-    modRuntimeOnly "dev.scsupercraft.mc.libraries:corelib-fabric-${minecraft_version}:${corelib_version}"
+    modCompileOnlyApi "dev.scsupercraft.mc.libraries.corelib:corelib-common-${minecraft_version}:${corelib_version}"
+    modRuntimeOnly "dev.scsupercraft.mc.libraries.corelib:corelib-fabric-${minecraft_version}:${corelib_version}"
 }
 ```
 
@@ -27,8 +27,8 @@ dependencies {
 
 ```gradle
 dependencies {
-    compileOnlyApi "dev.scsupercraft.mc.libraries:corelib-common-${minecraft_version}:${corelib_version}"
-    runtimeOnly "dev.scsupercraft.mc.libraries:corelib-neoforge-${minecraft_version}:${corelib_version}"
+    compileOnlyApi "dev.scsupercraft.mc.libraries.corelib:corelib-common-${minecraft_version}:${corelib_version}"
+    runtimeOnly "dev.scsupercraft.mc.libraries.corelib:corelib-neoforge-${minecraft_version}:${corelib_version}"
 }
 ```
 
@@ -39,5 +39,5 @@ For a list of available versions, see [CurseForge](https://minecraft.curseforge.
 In your `gradle.properties` file add the following:
 
 ```properties
-corelib_version = 1.0.0
+corelib_version = 1.0.1
 ```
